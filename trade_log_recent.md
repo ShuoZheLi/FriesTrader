@@ -19,3 +19,12 @@ Live cycle (Monday). Mode `live`, strategy version `56e585e`. One sell (ROIV tak
 - ROIV sell 0.071673 shares (take-profit +15%), filled at $43.2977 (about $3.10).
 
 Cash: $78.66. Open positions: 2 (ROIV 0.143347 shares, HTHT 0.227429 shares).
+
+## Afternoon risk check (14:14)
+
+Sell-only pass, mode `live`, strategy version `0b7aa90`. 2 positions checked, nothing triggered, no orders.
+
+- **ROIV:** $43.835 vs. $37.60 (+16.6%), a new high since entry, so the trailing stop isn't computed. Breakeven floor $37.60. Tiers +8% and +15% already fired; the +30% tier didn't fire.
+- **HTHT:** $51.975 vs. $52.06 (−0.2%). Volatility stop 5.10%, not hit.
+
+Orders placed: none.

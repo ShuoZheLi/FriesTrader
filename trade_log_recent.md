@@ -22,3 +22,12 @@ Live cycle (Tuesday). Mode `live`, strategy version `51d7407`. No sells, no buys
 **Orders placed:** none.
 
 Cash: $78.66. Open positions: 2 (ROIV 0.143347 shares, HTHT 0.227429 shares).
+
+## Afternoon risk check (14:14)
+
+Sell-only pass, mode `live`, strategy version `d506b98`. 2 positions checked, nothing triggered, no orders.
+
+- **ROIV:** $45.385 vs. $37.67 (+20.5%), a new high since entry, so the trailing stop isn't computed. Breakeven floor $37.67. Tiers +8% and +15% already fired; the +30% tier didn't fire.
+- **HTHT:** $52.30 vs. $52.06 (+0.5%). At a gain, so no stop is computed.
+
+Orders placed: none.

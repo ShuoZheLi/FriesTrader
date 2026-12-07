@@ -28,3 +28,11 @@ Live cycle (Monday). Mode `live`, strategy version `b55b866`. One sell (HTHT exi
 - **HTHT sell** (exit_existing): 0.227429 shares at a market order, filled at $53.76, about $12.23. Realized +$0.39. No wash-sale flag (sold at a gain, position fully closed).
 
 Cash: $90.89. Open positions: 1 (ROIV 0.143347 shares).
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `8331c16`. 1 position checked, nothing triggered, no orders.
+
+- **ROIV:** $45.775 vs. $37.67 (+21.5%). The stop trails the $47.64 high since entry: 3.91% below it against a 5.04% stop, not hit. Breakeven floor $37.67. Tiers +8% and +15% already fired; the +30% tier didn't fire.
+
+Orders placed: none.

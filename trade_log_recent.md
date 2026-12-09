@@ -22,3 +22,12 @@ Live cycle (Wednesday). Mode `live`, strategy version `b87df46`. No sells, one b
 - **OLLI buy**: $19.53 market order, filled 0.211753 shares at $92.23. No review alerts.
 
 Cash: about $71.36. Open positions: 2 (ROIV 0.143347 shares, OLLI 0.211753 shares).
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `cd2d158`. 2 positions checked, nothing triggered, no orders.
+
+- **ROIV:** $45.635 vs. $37.67 (+21.1%). The stop trails the $47.64 high since entry: 4.21% below it against a 5.02% stop, not hit. Breakeven floor $37.67. Tiers +8% and +15% already fired; the +30% tier didn't fire.
+- **OLLI:** $96.02 vs. $92.23 (+4.1%), bought this morning. At a gain, so no stop was computed; the breakeven stop isn't armed (needs +8%). No take-profit tier reached (first tier +8%).
+
+Orders placed: none.

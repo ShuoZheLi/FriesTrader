@@ -23,3 +23,11 @@ Live cycle (Thursday). Mode `live`, strategy version `9cce792`. One sell (ROIV, 
 - **ROIV sell** (stop-loss): 0.143347 shares, market order, filled at $44.955 (about $6.44). Realized +$1.04. No review alerts. No wash-sale flag, since the sale was a gain.
 
 Cash: $77.80. Open positions: 1 (OLLI 0.211753 shares).
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `66f21e7`. 1 position checked (ROIV was sold this morning), nothing triggered, no orders.
+
+- **OLLI:** $95.43 vs. $92.23 average cost (+3.5%). At a gain, so no stop was computed. The peak gain since entry is +5.3%, short of the +8% that arms the breakeven stop. No take-profit tier reached (first tier +8%).
+
+Orders placed: none.

@@ -21,3 +21,11 @@ Live cycle (Friday). Mode `live`, strategy version `6dc5a08`. No sells, no buys,
 **Orders placed:** none.
 
 Cash: $77.80. Open positions: 1 (OLLI 0.211753 shares).
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `09ee708`. 1 position checked, nothing triggered, no orders.
+
+- **OLLI:** $99.21 vs. $92.23 average cost (+7.6%). At a gain, so no stop was computed. The peak gain since entry is +7.6% (today's price), just short of the +8% that arms the breakeven stop. No take-profit tier reached (first tier +8%).
+
+Orders placed: none.

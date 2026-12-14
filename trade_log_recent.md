@@ -27,3 +27,11 @@ Outcomes:
 - **OLLI sell** (conviction trim): 0.092547 shares, market order, filled at $98.93 (≈ $9.16). Realized +$0.62, a gain, so the wash-sale rule doesn't apply.
 
 Cash: $86.96. Open positions: 1 (OLLI 0.119206 shares at $92.19 average).
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `bef35e1`. 1 position checked, nothing triggered, no orders.
+
+- **OLLI:** $98.16 vs. $92.19 average cost (+6.5%; Robinhood's average after this morning's trim). At a gain, so no stop was computed. The breakeven stop stays armed at $92.19 (peak gain since entry +9.4%). No take-profit tier reached (first tier +8%).
+
+Orders placed: none.

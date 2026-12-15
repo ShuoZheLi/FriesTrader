@@ -20,3 +20,11 @@ Live cycle (Tuesday). Mode `live`, strategy version `989c08f`. One sell (OLLI, t
 - **OLLI sell** (take-profit tier 1): 0.039735 shares at market, filled at $100.295 (≈ $3.99). Realized +$0.33. The sale realized a gain, so the wash-sale check does not apply.
 
 Cash: $90.95. Open positions: 1 (OLLI, 0.079471 shares; Robinhood shows a $92.23 average after the sale).
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `b5b5ed3`. 1 position checked, nothing triggered, no orders.
+
+- **OLLI:** $97.73 vs. $92.23 average cost (+6.0%). Tier 1 fired this morning, so the stop now trails the $101.10 high since entry: a 5.62% volatility-scaled stop (about $95.42), 3.3% below that high so far. Not triggered. The breakeven floor stays at $92.23. Tier 2 (+15%) not reached.
+
+Orders placed: none.

@@ -27,3 +27,9 @@ Live cycle (Wednesday). Mode `live`, strategy version `2297e62`. One sell (OLLI,
 - OLLI's full round trip (opened Dec 9): realized +$0.62 (conviction trim), +$0.33 (take-profit tier 1) and about +$0.22 (stop-loss), about +$1.17 in total.
 
 Cash: $98.50. Open positions: none.
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `ffea091`. No open positions: OLLI was sold in full by this morning's stop-loss. Nothing to check.
+
+Orders placed: none.

@@ -23,3 +23,9 @@ Live cycle (Thursday). Mode `live`, strategy version `c72a440`. No sells, no buy
 **Orders placed:** none.
 
 Cash: $98.50. Open positions: none.
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `beb4169`. No open positions: none have been held since the Dec 16 OLLI stop-loss exit, and this morning's Phase B bought nothing. Nothing to check.
+
+Orders placed: none.

@@ -13,3 +13,9 @@ Phase B, mode `live`, strategy version `8fd390d`.
 - **DPC** (medium): passed the buy gate (gap 1.37%, extension 4.12%, earnings 35 trading days away). Rejected at sizing because `medium` conviction is below the risk-off minimum of `high`.
 
 Orders placed: none.
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `a238057`. No open positions: none have been held since the Dec 16 OLLI stop-loss exit, and this morning's Phase B bought nothing. Nothing to check.
+
+Orders placed: none.

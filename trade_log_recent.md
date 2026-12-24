@@ -13,3 +13,9 @@ Phase B, mode `live`, strategy version `564742b`.
 - **ZETA** (medium): passed the buy gate (gap 0.65%, extension 4.53%, earnings 39 trading days away). Rejected at sizing for the same reason.
 
 Orders placed: none.
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `799d048`. No open positions: none have been held since the Dec 16 OLLI stop-loss exit, and this morning's Phase B bought nothing. Nothing to check.
+
+Orders placed: none.

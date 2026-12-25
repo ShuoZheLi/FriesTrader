@@ -7,3 +7,9 @@ Market holiday (Friday, Christmas): NYSE closed. Mode `live`, strategy version `
 **Positions:** none held, so there were no stop-loss or take-profit checks.
 
 Cash: $98.50. Open positions: 0.
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `00acd1e`. Market holiday (Christmas). No open positions: none have been held since the Dec 16 OLLI stop-loss exit. Nothing to check.
+
+Orders placed: none.

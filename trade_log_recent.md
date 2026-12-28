@@ -11,3 +11,9 @@ Phase B, mode `live`, strategy version `26f9c1f`.
 **Candidates:** none. The Dec 25 Phase A run's only thesis, AGLT, was `avoid`, so there was nothing for the Monday weekend-gap search or the buy gate to check.
 
 Orders placed: none.
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `ba151ec`. No open positions: none have been held since the Dec 16 OLLI stop-loss exit, and this morning's Phase B bought nothing. Nothing to check.
+
+Orders placed: none.

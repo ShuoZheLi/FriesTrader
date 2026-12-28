@@ -1,15 +1,13 @@
-# 2026-12-25
+# 2026-12-28
 
-Market holiday (Friday, Christmas): NYSE closed. Mode `live`, strategy version `70d87db`. No orders reviewed or placed. Open positions: none.
+Phase B, mode `live`, strategy version `26f9c1f`.
 
-**Why nothing traded:** there was no session to trade in and no fresh quote or open price to re-check candidates against. The buy gate, market-regime and loss-limit sizing steps were not run. The Dec 24 Phase A run proposed no long candidates (AGLT was `avoid`), so nothing was left undecided.
+**Market regime: risk-off.** SPY at $736.06 is 0.35% below its 50-day average of $738.61. It closed Dec 24 at $740.23, above the average, but opened lower this morning. VIX is 16.85, below the 25 threshold. Risk-off limits new entries to 3 positions and requires `high` conviction.
+
+**Loss limits: not halted.** Realized P&L is $0 for the day and $0 for the week. Net deposits are $100.00: account value $98.50, minus all-time realized P&L of -$1.50, minus unrealized P&L of $0.
 
 **Positions:** none held, so there were no stop-loss or take-profit checks.
 
-Cash: $98.50. Open positions: 0.
-
-## Afternoon risk check (14:13)
-
-Sell-only pass, mode `live`, strategy version `00acd1e`. Market holiday (Christmas). No open positions: none have been held since the Dec 16 OLLI stop-loss exit. Nothing to check.
+**Candidates:** none. The Dec 25 Phase A run's only thesis, AGLT, was `avoid`, so there was nothing for the Monday weekend-gap search or the buy gate to check.
 
 Orders placed: none.

@@ -15,3 +15,9 @@ Phase B, mode `live`, strategy version `74a7717`.
 - PRCH (risk flag `dilution_risk`): passed the buy gate, but `low` conviction is below the risk-off minimum of `high`.
 
 Orders placed: none.
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `607598a`. No open positions: none have been held since the Dec 16 OLLI stop-loss exit, and this morning's Phase B bought nothing. Nothing to check.
+
+Orders placed: none.

@@ -16,3 +16,9 @@ Phase B, mode `live`, strategy version `9f737d5`.
 - FIGS, AXGN: passed the buy gate, but `low` conviction is below the risk-off minimum of `high`.
 
 Orders placed: none.
+
+## Afternoon risk check (14:13)
+
+Sell-only pass, mode `live`, strategy version `e6472f2`. No open positions: none have been held since the Dec 16 OLLI stop-loss exit, and this morning's Phase B bought nothing. Nothing to check.
+
+Orders placed: none.
